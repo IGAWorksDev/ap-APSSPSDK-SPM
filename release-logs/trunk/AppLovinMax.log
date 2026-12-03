@@ -1,0 +1,15 @@
+Updating spec repo `cocoapods`
+Validating podspec
+ -> APSSPMediationAppLovinMax -> APSSPMediationAppLovinMax (13.6.3.4)
+    - WARN  | source: The version should be included in the Git tag.
+    - NOTE  | xcodebuild:  note: Using codesigning identity override: -
+    - NOTE  | [iOS] xcodebuild:  note: Building targets in dependency order
+    - NOTE  | [iOS] xcodebuild:  note: Target dependency graph (5 targets)
+    - WARN  | xcodebuild:  APSSPMediationAppLovinMax/AppLovinMax/Sources/Banner/AppLovinMaxMediationBannerView.swift:54:9: warning: switch covers known cases, but 'APSSPBannerSize' may have additional unknown values; this is an error in the Swift 6 language mode
+    - NOTE  | xcodebuild:  APSSPMediationAppLovinMax/AppLovinMax/Sources/Banner/AppLovinMaxMediationBannerView.swift:54:9: note: handle unknown values using "@unknown default"
+    - WARN  | xcodebuild:  APSSPMediationAppLovinMax/AppLovinMax/Sources/Native/AppLovinMediationNativeAdView.swift:63:19: warning: value 'rootViewController' was defined but never used; consider replacing with boolean test
+    - NOTE  | [iOS] xcodebuild:  2026-10-15 15:51:26.273 appintentsmetadataprocessor[81975:7804404] warning: Metadata extraction skipped. No AppIntents.framework dependency found.
+    - NOTE  | [iOS] xcodebuild:  note: Signing static framework with --generate-pre-encrypt-hashes (in target 'Pods-App' from project 'Pods')
+    - NOTE  | [iOS] xcodebuild:  2026-10-15 15:51:28.575 appintentsmetadataprocessor[82078:7804943] warning: Metadata extraction skipped. No AppIntents.framework dependency found.
+
+[!] Calling the GitHub commit API timed out. Please check GitHub’s status at https://status.github.com and try again later.

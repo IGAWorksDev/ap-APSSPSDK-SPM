@@ -1,0 +1,25 @@
+Updating spec repo `cocoapods`
+Validating podspec
+ -> APSSPMediationAppLovin -> APSSPMediationAppLovin (13.6.3.5)
+    - WARN  | source: The version should be included in the Git tag.
+    - NOTE  | xcodebuild:  note: Using codesigning identity override: -
+    - NOTE  | [iOS] xcodebuild:  note: Building targets in dependency order
+    - NOTE  | [iOS] xcodebuild:  note: Target dependency graph (5 targets)
+    - WARN  | xcodebuild:  APSSPMediationAppLovin/AppLovin/Sources/Banner/AppLovinMediationBannerView.swift:43:9: warning: switch covers known cases, but 'APSSPBannerSize' may have additional unknown values; this is an error in the Swift 6 language mode
+    - NOTE  | xcodebuild:  APSSPMediationAppLovin/AppLovin/Sources/Banner/AppLovinMediationBannerView.swift:43:9: note: handle unknown values using "@unknown default"
+    - WARN  | xcodebuild:  APSSPMediationAppLovin/AppLovin/Sources/Interstitial/AppLovinMediationInterstitialAd.swift:34:26: warning: 'shared()' is deprecated: This API is deprecated and will be removed in a future SDK version. Please use `-[ALInterstitialAd init]` instead.
+    - WARN  | xcodebuild:  APSSPMediationAppLovin/AppLovin/Sources/Interstitial/AppLovinMediationInterstitialAd.swift:35:26: warning: 'shared()' is deprecated: This API is deprecated and will be removed in a future SDK version. Please use `-[ALInterstitialAd init]` instead.
+    - WARN  | xcodebuild:  APSSPMediationAppLovin/AppLovin/Sources/Interstitial/AppLovinMediationInterstitialAd.swift:36:26: warning: 'shared()' is deprecated: This API is deprecated and will be removed in a future SDK version. Please use `-[ALInterstitialAd init]` instead.
+    - WARN  | xcodebuild:  APSSPMediationAppLovin/AppLovin/Sources/Interstitial/AppLovinMediationInterstitialAd.swift:41:39: warning: 'shared()' is deprecated: This API is deprecated and will be removed in a future SDK version. Please use `-[ALInterstitialAd init]` instead.
+    - WARN  | xcodebuild:  APSSPMediationAppLovin/AppLovin/Sources/InterstitialVideo/AppLovinMediationInterstitialVideoAd.swift:32:26: warning: 'shared()' is deprecated: This API is deprecated and will be removed in a future SDK version. Please use `-[ALInterstitialAd init]` instead.
+    - WARN  | xcodebuild:  APSSPMediationAppLovin/AppLovin/Sources/InterstitialVideo/AppLovinMediationInterstitialVideoAd.swift:33:26: warning: 'shared()' is deprecated: This API is deprecated and will be removed in a future SDK version. Please use `-[ALInterstitialAd init]` instead.
+    - WARN  | xcodebuild:  APSSPMediationAppLovin/AppLovin/Sources/InterstitialVideo/AppLovinMediationInterstitialVideoAd.swift:35:26: warning: 'shared()' is deprecated: This API is deprecated and will be removed in a future SDK version. Please use `-[ALInterstitialAd init]` instead.
+    - WARN  | xcodebuild:  APSSPMediationAppLovin/AppLovin/Sources/InterstitialVideo/AppLovinMediationInterstitialVideoAd.swift:40:39: warning: 'shared()' is deprecated: This API is deprecated and will be removed in a future SDK version. Please use `-[ALInterstitialAd init]` instead.
+    - WARN  | xcodebuild:  APSSPMediationAppLovin/AppLovin/Sources/RewardVideo/AppLovinMediationRewardVideoAd.swift:51:27: warning: 'isReadyForDisplay' is deprecated: This API is deprecated and will be removed in a future SDK version. Please load an ad using `ALAdService` and show the loaded `ALAd` using `-[ALIncentivizedInterstitialAd showAd:andNotify:]` instead.
+    - WARN  | xcodebuild:  APSSPMediationAppLovin/AppLovin/Sources/RewardVideo/AppLovinMediationRewardVideoAd.swift:55:28: warning: 'showAndNotify' is deprecated: This API is deprecated and will be removed in a future SDK version. Please load an ad using `ALAdService` and show the loaded `ALAd` using `-[ALIncentivizedInterstitialAd showAd:andNotify:]` instead.
+    - WARN  | xcodebuild:  APSSPMediationAppLovin/AppLovin/Sources/RewardVideo/AppLovinMediationRewardVideoAd.swift:62:25: warning: 'preloadAndNotify' is deprecated: This API is deprecated and will be removed in a future SDK version. Please load an ad using `ALAdService` and show the loaded `ALAd` using `-[ALIncentivizedInterstitialAd showAd:andNotify:]` instead.
+    - NOTE  | [iOS] xcodebuild:  2026-10-15 15:52:52.763 appintentsmetadataprocessor[83215:7810551] warning: Metadata extraction skipped. No AppIntents.framework dependency found.
+    - NOTE  | [iOS] xcodebuild:  note: Signing static framework with --generate-pre-encrypt-hashes (in target 'Pods-App' from project 'Pods')
+    - NOTE  | [iOS] xcodebuild:  2026-10-15 15:52:54.877 appintentsmetadataprocessor[83354:7811252] warning: Metadata extraction skipped. No AppIntents.framework dependency found.
+
+[!] Calling the GitHub commit API timed out. Please check GitHub’s status at https://status.github.com and try again later.

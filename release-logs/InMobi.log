@@ -1,0 +1,5 @@
+✅ 11030000.0.1  (adapterVersion 11.3.0.0, pin 11.3.0)
+✅ 11040000.0.1  (adapterVersion 11.4.0.0, pin 11.4.0)
+✅ 11040100.0.1  (adapterVersion 11.4.1.0, pin 11.4.1)
+── InMobi: 성공 3 / 실패 0 / 건너뜀 0
+[new 11.5.0.0] ✅ commit + tag 생성: 11050000.0.0

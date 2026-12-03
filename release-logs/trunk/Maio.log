@@ -1,0 +1,21 @@
+Updating spec repo `cocoapods`
+Validating podspec
+ -> APSSPMediationMaio -> APSSPMediationMaio (2.2.1.12)
+    - WARN  | source: The version should be included in the Git tag.
+    - NOTE  | xcodebuild:  note: Using codesigning identity override: -
+    - NOTE  | [iOS] xcodebuild:  note: Building targets in dependency order
+    - NOTE  | [iOS] xcodebuild:  note: Target dependency graph (5 targets)
+    - NOTE  | xcodebuild:  <module-includes>:1:9: note: in file included from <module-includes>:1:
+    - NOTE  | xcodebuild:  |         `- note: in file included from <module-includes>:1:
+    - NOTE  | xcodebuild:  /Users/odin/Library/Developer/Xcode/DerivedData/App-cboxgehtjmydkcafsipueyrsoesq/Build/Products/Release-iphonesimulator/XCFrameworkIntermediates/MaioSDK-v2/Maio.framework/Headers/Maio.h:23:9: note: in file included from /Users/odin/Library/Developer/Xcode/DerivedData/App-cboxgehtjmydkcafsipueyrsoesq/Build/Products/Release-iphonesimulator/XCFrameworkIntermediates/MaioSDK-v2/Maio.framework/Headers/Maio.h:23:
+    - NOTE  | xcodebuild:  |         `- note: in file included from /Users/odin/Library/Developer/Xcode/DerivedData/App-cboxgehtjmydkcafsipueyrsoesq/Build/Products/Release-iphonesimulator/XCFrameworkIntermediates/MaioSDK-v2/Maio.framework/Headers/Maio.h:23:
+    - WARN  | xcodebuild:  /Users/odin/Library/Developer/Xcode/DerivedData/App-cboxgehtjmydkcafsipueyrsoesq/Build/Products/Release-iphonesimulator/XCFrameworkIntermediates/MaioSDK-v2/Maio.framework/Headers/aestab.h:93:9: warning: 'ALIGN' macro redefined
+    - NOTE  | xcodebuild:  |         `- warning: 'ALIGN' macro redefined
+    - NOTE  | xcodebuild:  /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.2.sdk/usr/include/arm/param.h:61:9: note: previous definition is here
+    - NOTE  | xcodebuild:  |         `- note: previous definition is here
+    - NOTE  | xcodebuild:  /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.2.sdk/usr/include/i386/param.h:85:9: note: previous definition is here
+    - NOTE  | [iOS] xcodebuild:  2026-10-15 16:09:06.952 appintentsmetadataprocessor[1628:7881121] warning: Metadata extraction skipped. No AppIntents.framework dependency found.
+    - NOTE  | [iOS] xcodebuild:  note: Signing static framework with --generate-pre-encrypt-hashes (in target 'Pods-App' from project 'Pods')
+    - NOTE  | [iOS] xcodebuild:  2026-10-15 16:09:09.015 appintentsmetadataprocessor[1758:7881682] warning: Metadata extraction skipped. No AppIntents.framework dependency found.
+
+[!] Unable to accept duplicate entry for: APSSPMediationMaio (2.2.1.12)

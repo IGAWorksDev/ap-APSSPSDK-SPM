@@ -1,0 +1,14 @@
+Updating spec repo `cocoapods`
+Validating podspec
+ -> APSSPMediationGAM -> APSSPMediationGAM (13.5.0.4)
+    - WARN  | source: The version should be included in the Git tag.
+    - NOTE  | xcodebuild:  note: Using codesigning identity override: -
+    - NOTE  | [iOS] xcodebuild:  note: Building targets in dependency order
+    - NOTE  | [iOS] xcodebuild:  note: Target dependency graph (8 targets)
+    - WARN  | xcodebuild:  APSSPMediationGAM/GAM/Sources/Native/GAMMediationNativeAdView.swift:59:19: warning: value 'gamRenderer' was defined but never used; consider replacing with boolean test
+    - NOTE  | [iOS] xcodebuild:  note: Signing static framework with --generate-pre-encrypt-hashes (in target 'Google-Mobile-Ads-SDK' from project 'Pods')
+    - NOTE  | [iOS] xcodebuild:  note: Signing static framework with --generate-pre-encrypt-hashes (in target 'APSSPMediationGAM' from project 'Pods')
+    - NOTE  | [iOS] xcodebuild:  note: Signing static framework with --generate-pre-encrypt-hashes (in target 'Pods-App' from project 'Pods')
+    - NOTE  | [iOS] xcodebuild:  2026-10-15 15:47:16.649 appintentsmetadataprocessor[78879:7786025] warning: Metadata extraction skipped. No AppIntents.framework dependency found.
+
+[!] An internal server error occurred. Please check for any known status issues at https://twitter.com/CocoaPods and try again later.

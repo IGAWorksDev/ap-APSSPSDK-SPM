@@ -1,0 +1,27 @@
+Updating spec repo `cocoapods`
+Validating podspec
+ -> APSSPMediationMoloco -> APSSPMediationMoloco (4.5.1.15)
+    - WARN  | source: The version should be included in the Git tag.
+    - NOTE  | xcodebuild:  note: Using codesigning identity override: -
+    - NOTE  | [iOS] xcodebuild:  note: Building targets in dependency order
+    - NOTE  | [iOS] xcodebuild:  note: Target dependency graph (6 targets)
+    - WARN  | xcodebuild:  APSSPMediationMoloco/Moloco/Sources/Interstitial/MolocoInterstitialAdapter.swift:5:20: warning: conformance of 'MolocoInterstitialAdapter' to protocol 'APSSPInterstitialAdapterProtocol' crosses into main actor-isolated code and can cause data races; this is an error in the Swift 6 language mode
+    - NOTE  | xcodebuild:  APSSPMediationMoloco/Moloco/Sources/Interstitial/MolocoInterstitialAdapter.swift:5:20: note: isolate this conformance to the main actor with '@MainActor'
+    - NOTE  | xcodebuild:  APSSPMediationMoloco/Moloco/Sources/Interstitial/MolocoInterstitialAdapter.swift:5:20: note: turn data races into runtime errors with '@preconcurrency'
+    - NOTE  | xcodebuild:  APSSPMediationMoloco/Moloco/Sources/Interstitial/MolocoInterstitialAdapter.swift:27:28: note: main actor-isolated instance method 'connectDelegate(delegate:)' cannot satisfy nonisolated requirement
+    - NOTE  | xcodebuild:  APSSPMediationMoloco/Moloco/Sources/Interstitial/MolocoInterstitialAdapter.swift:35:28: note: main actor-isolated instance method 'present(from:completion:)' cannot satisfy nonisolated requirement
+    - WARN  | xcodebuild:  APSSPMediationMoloco/Moloco/Sources/RewardVideo/MolocoRewardVideoAdapter.swift:5:20: warning: conformance of 'MolocoRewardVideoAdapter' to protocol 'APSSPRewardVideoAdapterProtocol' crosses into main actor-isolated code and can cause data races; this is an error in the Swift 6 language mode
+    - NOTE  | xcodebuild:  APSSPMediationMoloco/Moloco/Sources/RewardVideo/MolocoRewardVideoAdapter.swift:5:20: note: isolate this conformance to the main actor with '@MainActor'
+    - NOTE  | xcodebuild:  APSSPMediationMoloco/Moloco/Sources/RewardVideo/MolocoRewardVideoAdapter.swift:5:20: note: turn data races into runtime errors with '@preconcurrency'
+    - NOTE  | xcodebuild:  APSSPMediationMoloco/Moloco/Sources/RewardVideo/MolocoRewardVideoAdapter.swift:27:28: note: main actor-isolated instance method 'connectDelegate(delegate:)' cannot satisfy nonisolated requirement
+    - NOTE  | xcodebuild:  APSSPMediationMoloco/Moloco/Sources/RewardVideo/MolocoRewardVideoAdapter.swift:35:28: note: main actor-isolated instance method 'present(from:completion:)' cannot satisfy nonisolated requirement
+    - WARN  | xcodebuild:  APSSPMediationMoloco/Moloco/Sources/VideoMix/MolocoVideoMixAdapter.swift:5:20: warning: conformance of 'MolocoVideoMixAdapter' to protocol 'APSSPVideoMixAdAdapterProtocol' crosses into main actor-isolated code and can cause data races; this is an error in the Swift 6 language mode
+    - NOTE  | xcodebuild:  APSSPMediationMoloco/Moloco/Sources/VideoMix/MolocoVideoMixAdapter.swift:5:20: note: isolate this conformance to the main actor with '@MainActor'
+    - NOTE  | xcodebuild:  APSSPMediationMoloco/Moloco/Sources/VideoMix/MolocoVideoMixAdapter.swift:5:20: note: turn data races into runtime errors with '@preconcurrency'
+    - NOTE  | xcodebuild:  APSSPMediationMoloco/Moloco/Sources/VideoMix/MolocoVideoMixAdapter.swift:27:28: note: main actor-isolated instance method 'connectVideoMixDelegate(delegate:)' cannot satisfy nonisolated requirement
+    - NOTE  | xcodebuild:  APSSPMediationMoloco/Moloco/Sources/VideoMix/MolocoVideoMixAdapter.swift:42:28: note: main actor-isolated instance method 'present(from:completion:)' cannot satisfy nonisolated requirement
+    - NOTE  | [iOS] xcodebuild:  2026-10-15 15:58:14.714 appintentsmetadataprocessor[96660:7850863] warning: Metadata extraction skipped. No AppIntents.framework dependency found.
+    - NOTE  | [iOS] xcodebuild:  note: Signing static framework with --generate-pre-encrypt-hashes (in target 'Pods-App' from project 'Pods')
+    - NOTE  | [iOS] xcodebuild:  2026-10-15 15:58:17.813 appintentsmetadataprocessor[96765:7851455] warning: Metadata extraction skipped. No AppIntents.framework dependency found.
+
+[!] Calling the GitHub commit API timed out. Please check GitHub’s status at https://status.github.com and try again later.

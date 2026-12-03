@@ -1,0 +1,19 @@
+Updating spec repo `cocoapods`
+Validating podspec
+ -> APSSPMediationFyber -> APSSPMediationFyber (8.4.7.4)
+    - WARN  | source: The version should be included in the Git tag.
+    - NOTE  | xcodebuild:  note: Using codesigning identity override: -
+    - NOTE  | [iOS] xcodebuild:  note: Building targets in dependency order
+    - NOTE  | [iOS] xcodebuild:  note: Target dependency graph (6 targets)
+    - WARN  | xcodebuild:  APSSPMediationFyber/Fyber/Sources/Initialization/FyberInitializationAdapter.swift:24:36: warning: 'initWithAppID' is deprecated: This API is deprecated, please use `initWithAppID:completionBlock:completionQueue:` instead
+    - WARN  | xcodebuild:  APSSPMediationFyber/Fyber/Sources/Banner/FyberMediationBannerView.swift:40:21: warning: 'useSecureConnections' is deprecated: This API is deprecated as of version 8.3.5.
+    - WARN  | xcodebuild:  APSSPMediationFyber/Fyber/Sources/Interstitial/FyberMediationInterstitialAd.swift:46:21: warning: 'useSecureConnections' is deprecated: This API is deprecated as of version 8.3.5.
+    - WARN  | xcodebuild:  APSSPMediationFyber/Fyber/Sources/InterstitialVideo/FyberMediationInterstitialVideoAd.swift:47:21: warning: 'useSecureConnections' is deprecated: This API is deprecated as of version 8.3.5.
+    - WARN  | xcodebuild:  APSSPMediationFyber/Fyber/Sources/RewardVideo/FyberMediationRewardVideoAd.swift:62:21: warning: 'useSecureConnections' is deprecated: This API is deprecated as of version 8.3.5.
+    - WARN  | xcodebuild:  APSSPMediationFyber/Fyber/Sources/RewardVideo/FyberMediationRewardVideoAd.swift:55:19: warning: value 'rootViewController' was defined but never used; consider replacing with boolean test
+    - WARN  | xcodebuild:  APSSPMediationFyber/Fyber/Sources/Native/FyberMediationUnifiedNativeAdView.swift:211:13: warning: variable 'visibleKeys' was never mutated; consider changing to 'let' constant
+    - NOTE  | [iOS] xcodebuild:  note: Signing static framework with --generate-pre-encrypt-hashes (in target 'APSSPMediationFyber' from project 'Pods')
+    - NOTE  | [iOS] xcodebuild:  note: Signing static framework with --generate-pre-encrypt-hashes (in target 'Pods-App' from project 'Pods')
+    - NOTE  | [iOS] xcodebuild:  2026-10-15 15:54:42.284 appintentsmetadataprocessor[89803:7830183] warning: Metadata extraction skipped. No AppIntents.framework dependency found.
+
+[!] Calling the GitHub commit API timed out. Please check GitHub’s status at https://status.github.com and try again later.

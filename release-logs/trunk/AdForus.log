@@ -1,0 +1,14 @@
+Updating spec repo `cocoapods`
+Validating podspec
+ -> APSSPMediationAdForus -> APSSPMediationAdForus (13.5.0.4)
+    - WARN  | source: The version should be included in the Git tag.
+    - NOTE  | xcodebuild:  note: Using codesigning identity override: -
+    - NOTE  | [iOS] xcodebuild:  note: Building targets in dependency order
+    - NOTE  | [iOS] xcodebuild:  note: Target dependency graph (8 targets)
+    - WARN  | xcodebuild:  APSSPMediationAdForus/AdForus/Sources/Native/AdForusMediationNativeAdView.swift:59:19: warning: value 'adForusRenderer' was defined but never used; consider replacing with boolean test
+    - NOTE  | [iOS] xcodebuild:  note: Signing static framework with --generate-pre-encrypt-hashes (in target 'Google-Mobile-Ads-SDK' from project 'Pods')
+    - NOTE  | [iOS] xcodebuild:  note: Signing static framework with --generate-pre-encrypt-hashes (in target 'APSSPMediationAdForus' from project 'Pods')
+    - NOTE  | [iOS] xcodebuild:  note: Signing static framework with --generate-pre-encrypt-hashes (in target 'Pods-App' from project 'Pods')
+    - NOTE  | [iOS] xcodebuild:  2026-10-15 15:51:02.090 appintentsmetadataprocessor[81695:7802366] warning: Metadata extraction skipped. No AppIntents.framework dependency found.
+
+[!] Unable to accept duplicate entry for: APSSPMediationAdForus (13.5.0.4)

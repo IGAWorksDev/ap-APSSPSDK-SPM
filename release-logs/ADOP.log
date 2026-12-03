@@ -1,0 +1,18 @@
+⏭  12100000.0.1 이미 존재
+✅ 12110000.0.1  (adapterVersion 12.11.0.0, pin 12.11.0)
+✅ 12120000.0.1  (adapterVersion 12.12.0.0, pin 12.12.0)
+✅ 12130000.0.1  (adapterVersion 12.13.0.0, pin 12.13.0)
+✅ 12140000.0.1  (adapterVersion 12.14.0.0, pin 12.14.0)
+✅ 13000000.0.1  (adapterVersion 13.0.0.0, pin 13.0.0)
+✅ 13010000.0.1  (adapterVersion 13.1.0.0, pin 13.1.0)
+✅ 13020000.0.1  (adapterVersion 13.2.0.0, pin 13.2.0)
+✅ 13030000.0.1  (adapterVersion 13.3.0.0, pin 13.3.0)
+✅ 13040000.0.1  (adapterVersion 13.4.0.0, pin 13.4.0)
+✅ 13050000.0.1  (adapterVersion 13.5.0.0, pin 13.5.0)
+✅ 13060000.0.1  (adapterVersion 13.6.0.0, pin 13.6.0)
+✅ 13070000.0.1  (adapterVersion 13.7.0.0, pin 13.7.0)
+✅ 13080000.0.1  (adapterVersion 13.8.0.0, pin 13.8.0)
+✅ 13090000.0.1  (adapterVersion 13.9.0.0, pin 13.9.0)
+── ADOP: 성공 14 / 실패 0 / 건너뜀 1
+[new 13.10.0.0] ✅ commit + tag 생성: 13100000.0.0
+[new 13.11.0.0] ✅ commit + tag 생성: 13110000.0.0

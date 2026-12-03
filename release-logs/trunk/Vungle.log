@@ -1,0 +1,30 @@
+Updating spec repo `cocoapods`
+Validating podspec
+ -> APSSPMediationVungle -> APSSPMediationVungle (7.7.3.3)
+    - WARN  | source: The version should be included in the Git tag.
+    - NOTE  | xcodebuild:  note: Using codesigning identity override: -
+    - NOTE  | [iOS] xcodebuild:  note: Building targets in dependency order
+    - NOTE  | [iOS] xcodebuild:  note: Target dependency graph (6 targets)
+    - WARN  | xcodebuild:  APSSPMediationVungle/Vungle/Sources/InterstitialVideo/VungleInterstitialVideoAdapter.swift:32:13: warning: initialization of immutable value 'biddingData' was never used; consider replacing with assignment to '_' or removing it
+    - WARN  | xcodebuild:  APSSPMediationVungle/Vungle/Sources/Banner/VungleMediationBannerView.swift:22:27: warning: 'VungleBanner' is deprecated: VungleBanner class will be deprecated and replaced by VungleBannerView class.
+    - WARN  | xcodebuild:  APSSPMediationVungle/Vungle/Sources/Banner/VungleMediationBannerView.swift:102:36: warning: 'VungleBanner' is deprecated: VungleBanner class will be deprecated and replaced by VungleBannerView class.
+    - WARN  | xcodebuild:  APSSPMediationVungle/Vungle/Sources/Banner/VungleMediationBannerView.swift:107:42: warning: 'VungleBanner' is deprecated: VungleBanner class will be deprecated and replaced by VungleBannerView class.
+    - WARN  | xcodebuild:  APSSPMediationVungle/Vungle/Sources/Banner/VungleMediationBannerView.swift:112:47: warning: 'VungleBanner' is deprecated: VungleBanner class will be deprecated and replaced by VungleBannerView class.
+    - WARN  | xcodebuild:  APSSPMediationVungle/Vungle/Sources/Banner/VungleMediationBannerView.swift:116:37: warning: 'VungleBanner' is deprecated: VungleBanner class will be deprecated and replaced by VungleBannerView class.
+    - WARN  | xcodebuild:  APSSPMediationVungle/Vungle/Sources/Banner/VungleMediationBannerView.swift:101:38: warning: 'VungleBannerDelegate' is deprecated: VungleBannerDelegate will be deprecated and replaced by VungleBannerViewDelegate protocol.
+    - WARN  | xcodebuild:  APSSPMediationVungle/Vungle/Sources/Banner/VungleMediationBannerView.swift:67:24: warning: 'VungleBanner' is deprecated: VungleBanner class will be deprecated and replaced by VungleBannerView class.
+    - WARN  | xcodebuild:  APSSPMediationVungle/Vungle/Sources/Banner/VungleMediationBannerView.swift:67:69: warning: 'BannerSize' is deprecated: BannerSize will be deprecated and will be replaced by VungleAdSize
+    - WARN  | xcodebuild:  APSSPMediationVungle/Vungle/Sources/Banner/VungleMediationBannerView.swift:73:24: warning: 'VungleBanner' is deprecated: VungleBanner class will be deprecated and replaced by VungleBannerView class.
+    - WARN  | xcodebuild:  APSSPMediationVungle/Vungle/Sources/Banner/VungleMediationBannerView.swift:73:69: warning: 'BannerSize' is deprecated: BannerSize will be deprecated and will be replaced by VungleAdSize
+    - WARN  | xcodebuild:  APSSPMediationVungle/Vungle/Sources/Banner/VungleMediationBannerView.swift:75:24: warning: 'VungleBanner' is deprecated: VungleBanner class will be deprecated and replaced by VungleBannerView class.
+    - WARN  | xcodebuild:  APSSPMediationVungle/Vungle/Sources/Banner/VungleMediationBannerView.swift:75:69: warning: 'BannerSize' is deprecated: BannerSize will be deprecated and will be replaced by VungleAdSize
+    - WARN  | xcodebuild:  APSSPMediationVungle/Vungle/Sources/Banner/VungleMediationBannerView.swift:65:9: warning: switch covers known cases, but 'APSSPBannerSize' may have additional unknown values; this is an error in the Swift 6 language mode
+    - NOTE  | xcodebuild:  APSSPMediationVungle/Vungle/Sources/Banner/VungleMediationBannerView.swift:65:9: note: handle unknown values using "@unknown default"
+    - WARN  | xcodebuild:  APSSPMediationVungle/Vungle/Sources/Native/VungleMediationNativeAdView.swift:66:19: warning: value 'rootViewController' was defined but never used; consider replacing with boolean test
+    - WARN  | xcodebuild:  APSSPMediationVungle/Vungle/Sources/Native/VungleNativeAdapter.swift:32:13: warning: initialization of immutable value 'biddingData' was never used; consider replacing with assignment to '_' or removing it
+    - WARN  | xcodebuild:  APSSPMediationVungle/Vungle/Sources/RewardVideo/VungleRewardVideoAdapter.swift:33:13: warning: initialization of immutable value 'biddingData' was never used; consider replacing with assignment to '_' or removing it
+    - NOTE  | [iOS] xcodebuild:  note: Signing static framework with --generate-pre-encrypt-hashes (in target 'APSSPMediationVungle' from project 'Pods')
+    - NOTE  | [iOS] xcodebuild:  note: Signing static framework with --generate-pre-encrypt-hashes (in target 'Pods-App' from project 'Pods')
+    - NOTE  | [iOS] xcodebuild:  2026-10-15 16:05:46.806 appintentsmetadataprocessor[99777:7871181] warning: Metadata extraction skipped. No AppIntents.framework dependency found.
+
+[!] Calling the GitHub commit API timed out. Please check GitHub’s status at https://status.github.com and try again later.

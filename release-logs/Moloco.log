@@ -1,0 +1,14 @@
+✅ 4040100.0.1  (adapterVersion 4.4.1.0, pin 4.4.1)
+✅ 4050000.0.1  (adapterVersion 4.5.0.0, pin 4.5.0)
+✅ 4050100.0.1  (adapterVersion 4.5.1.0, pin 4.5.1)
+✅ 4060000.0.1  (adapterVersion 4.6.0.0, pin 4.6.0)
+✅ 4060100.0.1  (adapterVersion 4.6.1.0, pin 4.6.1)
+✅ 4070000.0.1  (adapterVersion 4.7.0.0, pin 4.7.0)
+✅ 4080000.0.1  (adapterVersion 4.8.0.0, pin 4.8.0)
+✅ 4080100.0.1  (adapterVersion 4.8.1.0, pin 4.8.1)
+✅ 4090000.0.1  (adapterVersion 4.9.0.0, pin 4.9.0)
+✅ 4090100.0.1  (adapterVersion 4.9.1.0, pin 4.9.1)
+✅ 4100000.0.1  (adapterVersion 4.10.0.0, pin 4.10.0)
+── Moloco: 성공 11 / 실패 0 / 건너뜀 0
+[new 4.11.0.0] ✅ commit + tag 생성: 4110000.0.0
+[new 4.11.1.0] ✅ commit + tag 생성: 4110100.0.0

@@ -1,0 +1,14 @@
+Updating spec repo `cocoapods`
+Validating podspec
+ -> APSSPMediationADOP -> APSSPMediationADOP (13.5.0.4)
+    - WARN  | source: The version should be included in the Git tag.
+    - NOTE  | xcodebuild:  note: Using codesigning identity override: -
+    - NOTE  | [iOS] xcodebuild:  note: Building targets in dependency order
+    - NOTE  | [iOS] xcodebuild:  note: Target dependency graph (8 targets)
+    - WARN  | xcodebuild:  APSSPMediationADOP/ADOP/Sources/Native/ADOPMediationNativeAdView.swift:62:19: warning: value 'admobRenderer' was defined but never used; consider replacing with boolean test
+    - NOTE  | [iOS] xcodebuild:  note: Signing static framework with --generate-pre-encrypt-hashes (in target 'Google-Mobile-Ads-SDK' from project 'Pods')
+    - NOTE  | [iOS] xcodebuild:  note: Signing static framework with --generate-pre-encrypt-hashes (in target 'APSSPMediationADOP' from project 'Pods')
+    - NOTE  | [iOS] xcodebuild:  note: Signing static framework with --generate-pre-encrypt-hashes (in target 'Pods-App' from project 'Pods')
+    - NOTE  | [iOS] xcodebuild:  2026-10-15 15:49:34.639 appintentsmetadataprocessor[80378:7795148] warning: Metadata extraction skipped. No AppIntents.framework dependency found.
+
+[!] Unable to accept duplicate entry for: APSSPMediationADOP (13.5.0.4)

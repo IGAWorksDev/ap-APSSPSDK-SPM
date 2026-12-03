@@ -1,0 +1,9 @@
+✅ 4160500.0.1  (adapterVersion 4.16.5.0, pin 4.16.5)
+✅ 4170000.0.1  (adapterVersion 4.17.0.0, pin 4.17.0)
+✅ 4180000.0.1  (adapterVersion 4.18.0.0, pin 4.18.0)
+✅ 4180100.0.1  (adapterVersion 4.18.1.0, pin 4.18.1)
+✅ 4190000.0.1  (adapterVersion 4.19.0.0, pin 4.19.0)
+✅ 4200000.0.1  (adapterVersion 4.20.0.0, pin 4.20.0)
+── UnityAds: 성공 6 / 실패 0 / 건너뜀 0
+[new 4.20.1.0] ✅ commit + tag 생성: 4200100.0.0
+[new 4.21.0.0] ✅ commit + tag 생성: 4210000.0.0

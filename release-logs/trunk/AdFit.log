@@ -1,0 +1,12 @@
+Updating spec repo `cocoapods`
+Validating podspec
+ -> APSSPMediationAdFit -> APSSPMediationAdFit (3.18.3.13)
+    - WARN  | source: The version should be included in the Git tag.
+    - NOTE  | xcodebuild:  note: Using codesigning identity override: -
+    - NOTE  | [iOS] xcodebuild:  note: Building targets in dependency order
+    - NOTE  | [iOS] xcodebuild:  note: Target dependency graph (5 targets)
+    - NOTE  | [iOS] xcodebuild:  2026-10-15 16:07:02.670 appintentsmetadataprocessor[426:7874385] warning: Metadata extraction skipped. No AppIntents.framework dependency found.
+    - NOTE  | [iOS] xcodebuild:  note: Signing static framework with --generate-pre-encrypt-hashes (in target 'Pods-App' from project 'Pods')
+    - NOTE  | [iOS] xcodebuild:  2026-10-15 16:07:04.928 appintentsmetadataprocessor[589:7874937] warning: Metadata extraction skipped. No AppIntents.framework dependency found.
+
+[!] Calling the GitHub commit API timed out. Please check GitHub’s status at https://status.github.com and try again later.
